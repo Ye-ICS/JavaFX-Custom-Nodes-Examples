@@ -9,7 +9,7 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) {
-        CentreView rootNode = new CentreView(); // Creates a CentreView custom node.
+        MainView rootNode = new MainView(); // Creates a MainView custom node.
         
         Scene scene = new Scene(rootNode, 400, 300);
         stage.setScene(scene);
