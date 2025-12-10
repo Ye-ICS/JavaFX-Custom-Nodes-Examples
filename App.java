@@ -9,9 +9,9 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) {
-        MainView rootNode = new MainView(); // Creates a MainView custom node.
+        WelcomeView rootNode = new WelcomeView(); // Creates a WelcomeView custom node.
         
-        Scene scene = new Scene(rootNode, 400, 300);
+        Scene scene = new Scene(rootNode);
         stage.setScene(scene);
         stage.setTitle("Custom Nodes Example");
         stage.show();
