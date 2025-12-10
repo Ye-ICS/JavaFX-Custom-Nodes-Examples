@@ -10,7 +10,7 @@ class MainView extends BorderPane {
 
         CentreView centreView = new CentreView();
         ToolBar bottomView = new ToolBar();
-        SidePanel sideView = new SidePanel();
+        SidePanel sideView = new SidePanel(0, 100); // Pass slider range values to SidePanel constructor.
 
         setCenter(centreView);
         setBottom(bottomView);
