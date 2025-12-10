@@ -9,6 +9,8 @@ import javafx.scene.layout.VBox;
  * Contains some controls.
  */
 class SidePanel extends VBox {
+    Slider slider;
+
     /**
      * Constructs a SidePanel layout with a slider, a toggle button, and a spinner.
      * @param sliderMin minimum value for the slider
@@ -19,7 +21,7 @@ class SidePanel extends VBox {
 
         Label label = new Label("Side Panel");
         Label sliderLabel = new Label("Adjust Value:");
-        Slider slider = new Slider(sliderMin, sliderMax, 75);
+        slider = new Slider(sliderMin, sliderMax, 75);
         slider.setShowTickLabels(true);
         Label toggleLabel = new Label("Toggle Option:");
         ToggleButton toggleButton = new ToggleButton("Toggle Me");
